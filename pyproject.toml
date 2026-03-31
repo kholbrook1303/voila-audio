@@ -15,14 +15,14 @@ authors = [
 
 # Core dependencies
 dependencies = [
-    "numpy==2.4.3",
-    "pillow==12.1.1",
-    "mutagen==1.47.0",
-    "pydub==0.25.1",
-    "wavio==0.0.9",
-    "scipy==1.17.1",
-    "lmdb==1.8.1",
-    "msgpack==1.1.2"
+    "numpy>=2.4.3",
+    "pillow>=12.1.1",
+    "mutagen>=1.47.0",
+    "pydub>=0.25.1",
+    "wavio>=0.0.9",
+    "scipy>=1.17.1",
+    "lmdb>=1.8.1",
+    "msgpack>=1.1.2"
 ]
 
 # Optional web UI
