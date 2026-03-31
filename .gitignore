@@ -1,0 +1,91 @@
+# Python
+
+pycache
+.py[cod]
+$py.class
+
+# Distribution  packaging
+
+build
+dist
+.egg-info
+.eggs
+
+# Virtual environments
+
+env
+venv
+.venv
+ENV
+
+# Installer logs
+
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test  coverage
+
+htmlcov
+.tox
+.nox
+.coverage
+.coverage.
+.cache
+pytest_cache
+
+# Type checkers
+
+.mypy_cache
+.pyre
+.pytype
+
+# Jupyter
+
+.ipynb_checkpoints
+
+# VS Code
+
+.vscode
+
+# Visual Studio
+
+# Project files
+
+.pyproj
+.sln
+
+# User-specific files
+
+.user
+.userosscache
+.suo
+
+# Build results
+
+bin
+obj
+Debug
+Release
+
+# Python Tools for VS
+
+.ptvs
+pycache
+
+# Visual Studio cache
+
+.vs
+
+# OS-specific
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+.log
+
+# Local config
+
+.env
+.env.

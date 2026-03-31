@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Artists ({{letter}})</h2>
+
+{% for artist in artists %}
+<div class="card">
+    <a href="/ui/artist/{{ artist | urlencode }}">{{ artist }}</a>
+</div>
+{% endfor %}
+{% endblock %}

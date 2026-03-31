@@ -1,0 +1,2 @@
+recursive-include voila_web/templates *.html
+recursive-include voila_web/static *

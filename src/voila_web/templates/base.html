@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Voila</title>
+    <style>
+        body {
+            background: #0f1117;
+            color: #e6e6e6;
+            font-family: Arial;
+            margin: 0;
+        }
+
+        header {
+            background: #1a1d26;
+            padding: 20px;
+            font-size: 28px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        a {
+            color: #8ab4f8;
+            text-decoration: none;
+        }
+
+        .alphabet {
+            text-align: center;
+            padding: 10px;
+        }
+
+            .alphabet a {
+                margin: 0 6px;
+            }
+
+        .container {
+            padding: 20px;
+        }
+
+        .card {
+            background: #1c1f2b;
+            padding: 15px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        .album {
+            display: flex;
+            gap: 20px;
+        }
+
+        .artwork {
+            width: 120px;
+            height: 120px;
+            background: #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 6px;
+            border-bottom: 1px solid #333;
+        }
+    </style>
+</head>
+<body>
+
+    <header>Voila</header>
+
+    <div class="alphabet">
+        {% for l in "ABCDEFGHIJKLMNOPQRSTUVWXYZ" %}
+        <a href="/ui/artists/{{l}}">{{l}}</a>
+        {% endfor %}
+    </div>
+
+    <div class="container">
+        {% block content %}{% endblock %}
+    </div>
+
+</body>
+</html>

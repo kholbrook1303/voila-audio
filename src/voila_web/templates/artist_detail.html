@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>{{artist}}</h2>
+
+{% for album in albums %}
+<div class="card">
+    <div class="album">
+        <div class="artwork">
+            {% if album.artwork %}
+            <img src="data:image/png;base64,{{album.artwork}}" width="120">
+            {% else %}
+            N/A
+            {% endif %}
+        </div>
+
+        <div>
+            <h3>{{album.album}}</h3>
+
+            <table>
+                <tr>
+                    <th>Track</th>
+                    <th>ID</th>
+                    <th>Hashes</th>
+                    <!--<th>Density</th>
+                    <th>Dropout</th>-->
+                </tr>
+
+                {% for t in album.tracks %}
+                <tr>
+                    <td>{{ t["meta"]["song_name"] }}</td>
+                    <td>{{ t["meta"]["song_id"] }}</td>
+                    <td>{{ t["meta"].get("fingerprint_count", 0) }}</td>
+                    <!--<td>{{ "%.2f"|format(t["diag"]["hash_density_per_frame"]) if t["diag"] else "N/A" }}</td>
+                    <td>{{ "%.2f"|format(t["diag"]["dropout_severity_score"]) if t["diag"] else "N/A" }}</td>-->
+                </tr>
+                {% endfor %}
+            </table>
+        </div>
+    </div>
+</div>
+{% endfor %}
+
+{% endblock %}
